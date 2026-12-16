@@ -12,7 +12,7 @@ export const site = {
   ],
   links: {
     /** Local file: put PDF in `public/` and use `/your-file.pdf?v=1` */
-    resume: "/LucasDiaz-Resume.pdf",
+    resume: "/LucasDiaz-Resume.pdf?v=2",
     email: "lucasdz.dev@gmail.com",
     linkedin: "https://www.linkedin.com/in/lucasemanueldiaz/",
     github: "https://github.com/Lucasdiaz-dev",
